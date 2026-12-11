@@ -1,0 +1,12 @@
+{
+  "name": "shipguard-context-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/shipguard.test.js"
+  },
+  "dependencies": {
+    "@forge/api": "^5.0.0",
+    "@forge/resolver": "^1.6.0"
+  }
+}
